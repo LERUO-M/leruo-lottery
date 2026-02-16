@@ -1,0 +1,220 @@
+:root {
+  --primary: #00f3ff;
+  --secondary: #bc13fe;
+  --background: #050510;
+  --surface: #121225;
+  --text: #e0f7fa;
+  --accent: #00ff9d;
+  --shadow: 0 0 15px rgba(0, 243, 255, 0.2);
+}
+
+body {
+  margin: 0;
+  font-family: 'Courier New', Courier, monospace;
+  background-color: var(--background);
+  color: var(--text);
+}
+
+.App {
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.App-header {
+  background: linear-gradient(90deg, #000, var(--surface));
+  border-bottom: 2px solid var(--primary);
+  width: 100%;
+  padding: 20px 0;
+  color: var(--primary);
+  box-shadow: var(--shadow);
+  margin-bottom: 40px;
+}
+
+.App-header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  text-shadow: 0 0 10px var(--primary);
+  letter-spacing: 3px;
+}
+
+.connect-btn {
+  background-color: transparent;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: transform 0.2s;
+  font-family: inherit;
+}
+
+.connect-btn:hover {
+  background-color: var(--accent);
+  color: var(--background);
+  box-shadow: 0 0 15px var(--accent);
+}
+
+.stats-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+  width: 90%;
+  max-width: 800px;
+}
+
+.stat-card {
+  background: var(--surface);
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: var(--shadow);
+  flex: 1;
+  min-width: 150px;
+  border: 1px solid var(--primary);
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--accent);
+  margin: 10px 0 0 0;
+  text-shadow: 0 0 5px var(--accent);
+}
+
+.game-section {
+  background: var(--surface);
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  width: 90%;
+  max-width: 600px;
+  margin-bottom: 40px;
+  border: 1px solid var(--secondary);
+}
+
+.number-inputs {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin: 30px 0;
+  flex-wrap: wrap;
+}
+
+.number-inputs input {
+  width: 40px;
+  height: 40px;
+  text-align: center;
+  font-size: 1.2rem;
+  border: 1px solid var(--secondary);
+  border-radius: 5px;
+  background-color: var(--background);
+  color: var(--text);
+  outline: none;
+  font-family: inherit;
+}
+
+.number-inputs input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 10px var(--primary);
+}
+
+.action-btn {
+  background: linear-gradient(45deg, var(--primary), var(--secondary));
+  color: var(--background);
+  border: none;
+  padding: 15px 40px;
+  font-size: 1.2rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  font-family: inherit;
+  text-transform: uppercase;
+}
+
+.action-btn:hover:not(:disabled) {
+  box-shadow: 0 0 20px var(--secondary);
+}
+
+.action-btn:disabled {
+  background: #333;
+  color: #666;
+  cursor: not-allowed;
+}
+
+.status-message {
+  margin-top: 20px;
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.results-section {
+  margin-top: 20px;
+  padding: 20px;
+  width: 100%;
+  max-width: 600px;
+}
+
+.winning-numbers {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.ball {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%; /* Keep balls round */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+  background: var(--surface);
+  border: 1px solid var(--text);
+}
+
+.ball.winning {
+  background: var(--accent);
+  color: var(--background);
+  box-shadow: 0 0 10px var(--accent);
+  border: none;
+}
+
+.ball.match {
+  background: var(--primary);
+  color: var(--background);
+  box-shadow: 0 0 10px var(--primary);
+  border: none;
+}
+
+.ball.miss {
+  background: #333;
+  color: #888;
+  border-color: #555;
+}
+
+.draw-btn {
+  background-color: transparent;
+  color: var(--primary);
+  border: 1px solid var(--primary);
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-family: inherit;
+  text-transform: uppercase;
+}
+
+.draw-btn:hover {
+  background-color: var(--primary);
+  color: var(--background);
+  box-shadow: 0 0 10px var(--primary);
+}
