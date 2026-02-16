@@ -28,9 +28,12 @@ The project is split into a smart contract backend and a React-based frontend.
 * **Owner Fee:** A fixed 10% fee from ticket prices is routed to the contract owner.
 * **Sequential Logic:** Winning numbers must match the index of the generated numbers (1st ball generated = 1st ball on ticket).
 
-## 💻 Local Setup
+## 💻 Local Development
 
-1. **Clone and Install:**
+To run the frontend lottery interface locally:
+
+1. **Navigate to the frontend directory:**
    ```bash
-   git clone <your-repo-link>
+   cd valentines-lotto
    npm install
+   npm start
